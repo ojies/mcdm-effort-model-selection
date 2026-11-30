@@ -1,0 +1,102 @@
+{
+  "Desharnais": {
+    "promethee_q": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "topsis": [
+      "Bagging",
+      "Stacking",
+      "Boosting"
+    ],
+    "vikor": [
+      "Bagging",
+      "Stacking",
+      "Boosting"
+    ],
+    "kendall_topsis_vs_promethee": 0.33333333333333337,
+    "kendall_vikor_vs_promethee": 0.33333333333333337,
+    "baselines": {
+      "pick_lowest_MAE": "Bagging",
+      "mae_gap": 46.54967783512734,
+      "q_MAE": 111.82647956130285,
+      "noise_aware_rule": "Bagging"
+    }
+  },
+  "Maxwell": {
+    "promethee_q": [
+      "Boosting",
+      "Stacking",
+      "Bagging"
+    ],
+    "topsis": [
+      "Boosting",
+      "Stacking",
+      "Bagging"
+    ],
+    "vikor": [
+      "Boosting",
+      "Stacking",
+      "Bagging"
+    ],
+    "kendall_topsis_vs_promethee": 1.0,
+    "kendall_vikor_vs_promethee": 1.0,
+    "baselines": {
+      "pick_lowest_MAE": "Boosting",
+      "mae_gap": 23.6832387524978,
+      "q_MAE": 298.7058347136642,
+      "noise_aware_rule": "Bagging"
+    }
+  },
+  "Kitchenham": {
+    "promethee_q": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "topsis": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "vikor": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "kendall_topsis_vs_promethee": 1.0,
+    "kendall_vikor_vs_promethee": 1.0,
+    "baselines": {
+      "pick_lowest_MAE": "Bagging",
+      "mae_gap": 33.3674254379614,
+      "q_MAE": 2128.1228485581,
+      "noise_aware_rule": "Bagging"
+    }
+  },
+  "China": {
+    "promethee_q": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "topsis": [
+      "Boosting",
+      "Stacking",
+      "Bagging"
+    ],
+    "vikor": [
+      "Boosting",
+      "Stacking",
+      "Bagging"
+    ],
+    "kendall_topsis_vs_promethee": -0.33333333333333337,
+    "kendall_vikor_vs_promethee": -0.33333333333333337,
+    "baselines": {
+      "pick_lowest_MAE": "Boosting",
+      "mae_gap": 25.814688688733895,
+      "q_MAE": 93.175308117508,
+      "noise_aware_rule": "Bagging"
+    }
+  }
+}

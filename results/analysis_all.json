@@ -1,0 +1,372 @@
+{
+  "Desharnais": {
+    "n_folds": 50,
+    "weights_critic": {
+      "RMSE": 0.20199537176482574,
+      "MAE": 0.3875274896311497,
+      "R2": 0.20347713860402455,
+      "Interpretability": 0.126,
+      "EaseOfUse": 0.081
+    },
+    "weights_entropy": {
+      "RMSE": 0.06384417467967053,
+      "MAE": 0.11365629935193027,
+      "R2": 0.6154995259683992,
+      "Interpretability": 0.126,
+      "EaseOfUse": 0.081
+    },
+    "weights_ahp": {
+      "RMSE": 0.26433333333333336,
+      "MAE": 0.26433333333333336,
+      "R2": 0.26433333333333336,
+      "Interpretability": 0.12600000000000003,
+      "EaseOfUse": 0.08100000000000002
+    },
+    "weights_anp_old": {
+      "RMSE": 0.26862256084129493,
+      "MAE": 0.2560613812069088,
+      "R2": 0.26831605795179636,
+      "Interpretability": 0.12600000000000003,
+      "EaseOfUse": 0.08100000000000002
+    },
+    "promethee_q_critic": {
+      "net": {
+        "Bagging": 0.16575,
+        "Boosting": -0.021000000000000005,
+        "Stacking": -0.14475
+      },
+      "ranking": [
+        "Bagging",
+        "Boosting",
+        "Stacking"
+      ],
+      "q": {
+        "RMSE": 167.64358640220814,
+        "MAE": 111.82647956130285,
+        "R2": 0.09251659832337564,
+        "Interpretability": 0.0,
+        "EaseOfUse": 0.0
+      }
+    },
+    "ranking_ahp": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "ranking_anp_supermatrix": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "ranking_critic": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "ranking_ahp_noq": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "kendall_critic_vs_ahp": 1.0,
+    "kendall_anp_vs_ahp": 1.0,
+    "significance": null,
+    "sa": {
+      "baseline_MAR_p0": 3671.377177631579,
+      "SA": {
+        "Bagging": 0.5125856117012522,
+        "Boosting": 0.4930760260237621,
+        "Stacking": 0.4999065336379199
+      },
+      "glass_delta": {
+        "Bagging": 5.539913489968919,
+        "Boosting": 5.329058143249931,
+        "Stacking": 5.402880779725071
+      }
+    }
+  },
+  "Maxwell": {
+    "n_folds": 50,
+    "weights_critic": {
+      "RMSE": 0.21051328989489534,
+      "MAE": 0.4070059649603288,
+      "R2": 0.17548074514477585,
+      "Interpretability": 0.12600000000000003,
+      "EaseOfUse": 0.08100000000000002
+    },
+    "weights_entropy": {
+      "RMSE": 0.27620433229262453,
+      "MAE": 0.12504407677111734,
+      "R2": 0.3917515909362581,
+      "Interpretability": 0.126,
+      "EaseOfUse": 0.081
+    },
+    "weights_ahp": {
+      "RMSE": 0.26433333333333336,
+      "MAE": 0.26433333333333336,
+      "R2": 0.26433333333333336,
+      "Interpretability": 0.12600000000000003,
+      "EaseOfUse": 0.08100000000000002
+    },
+    "weights_anp_old": {
+      "RMSE": 0.26446223799266233,
+      "MAE": 0.26251809717142616,
+      "R2": 0.2660196648359115,
+      "Interpretability": 0.126,
+      "EaseOfUse": 0.081
+    },
+    "promethee_q_critic": {
+      "net": {
+        "Bagging": -0.5506184691239331,
+        "Boosting": 0.32166428150220217,
+        "Stacking": 0.22895418762173098
+      },
+      "ranking": [
+        "Boosting",
+        "Stacking",
+        "Bagging"
+      ],
+      "q": {
+        "RMSE": 551.0006886604764,
+        "MAE": 298.7058347136642,
+        "R2": 0.04869626020056131,
+        "Interpretability": 0.0,
+        "EaseOfUse": 0.0
+      }
+    },
+    "ranking_ahp": [
+      "Boosting",
+      "Stacking",
+      "Bagging"
+    ],
+    "ranking_anp_supermatrix": [
+      "Boosting",
+      "Stacking",
+      "Bagging"
+    ],
+    "ranking_critic": [
+      "Boosting",
+      "Stacking",
+      "Bagging"
+    ],
+    "ranking_ahp_noq": [
+      "Stacking",
+      "Boosting",
+      "Bagging"
+    ],
+    "kendall_critic_vs_ahp": 1.0,
+    "kendall_anp_vs_ahp": 1.0,
+    "significance": null,
+    "sa": {
+      "baseline_MAR_p0": 8611.704333333331,
+      "SA": {
+        "Bagging": 0.6046483814657158,
+        "Boosting": 0.6638853266979354,
+        "Stacking": 0.6611352045576725
+      },
+      "glass_delta": {
+        "Bagging": 4.653259462973522,
+        "Boosting": 5.109135777884488,
+        "Stacking": 5.087971358585969
+      }
+    }
+  },
+  "Kitchenham": {
+    "n_folds": 30,
+    "weights_critic": {
+      "RMSE": 0.19897007262185082,
+      "MAE": 0.3960428452912395,
+      "R2": 0.19798708208690968,
+      "Interpretability": 0.12600000000000003,
+      "EaseOfUse": 0.08100000000000002
+    },
+    "weights_entropy": {
+      "RMSE": 0.24776956288467433,
+      "MAE": 0.179878237743226,
+      "R2": 0.3653521993720997,
+      "Interpretability": 0.12600000000000003,
+      "EaseOfUse": 0.08100000000000002
+    },
+    "weights_ahp": {
+      "RMSE": 0.26433333333333336,
+      "MAE": 0.26433333333333336,
+      "R2": 0.26433333333333336,
+      "Interpretability": 0.12600000000000003,
+      "EaseOfUse": 0.08100000000000002
+    },
+    "weights_anp_old": {
+      "RMSE": 0.26434559157258053,
+      "MAE": 0.26431165271724266,
+      "R2": 0.2643427557101768,
+      "Interpretability": 0.126,
+      "EaseOfUse": 0.081
+    },
+    "promethee_q_critic": {
+      "net": {
+        "Bagging": 0.5622483746685716,
+        "Boosting": 0.3742037692913447,
+        "Stacking": -0.9364521439599163
+      },
+      "ranking": [
+        "Bagging",
+        "Boosting",
+        "Stacking"
+      ],
+      "q": {
+        "RMSE": 7882.6045520777525,
+        "MAE": 2128.1228485581,
+        "R2": 4.502125247334222,
+        "Interpretability": 0.0,
+        "EaseOfUse": 0.0
+      }
+    },
+    "ranking_ahp": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "ranking_anp_supermatrix": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "ranking_critic": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "ranking_ahp_noq": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "kendall_critic_vs_ahp": 1.0,
+    "kendall_anp_vs_ahp": 1.0,
+    "significance": {
+      "friedman": {
+        "chi2": 0.06666666666666288,
+        "p": 0.9672161004820078
+      },
+      "wilcoxon_pairwise": {
+        "Bagging vs Boosting": {
+          "p": 0.3817984350025654
+        },
+        "Bagging vs Stacking": {
+          "p": 0.4161298982799053
+        }
+      }
+    },
+    "sa": {
+      "baseline_MAR_p0": 3773.7315310344825,
+      "SA": {
+        "Bagging": 0.6634435768604356,
+        "Boosting": 0.6546015526826282,
+        "Stacking": -1.2512575693994679
+      },
+      "glass_delta": {
+        "Bagging": 3.198644180001042,
+        "Boosting": 3.1560143465649992,
+        "Stacking": -6.03265730747108
+      }
+    }
+  },
+  "China": {
+    "n_folds": 30,
+    "weights_critic": {
+      "RMSE": 0.19808146158440762,
+      "MAE": 0.3949050002852601,
+      "R2": 0.2000135381303323,
+      "Interpretability": 0.12600000000000003,
+      "EaseOfUse": 0.08100000000000002
+    },
+    "weights_entropy": {
+      "RMSE": 0.09512860938772374,
+      "MAE": 0.03479357829944885,
+      "R2": 0.6630778123128274,
+      "Interpretability": 0.126,
+      "EaseOfUse": 0.081
+    },
+    "weights_ahp": {
+      "RMSE": 0.26433333333333336,
+      "MAE": 0.26433333333333336,
+      "R2": 0.26433333333333336,
+      "Interpretability": 0.12600000000000003,
+      "EaseOfUse": 0.08100000000000002
+    },
+    "weights_anp_old": {
+      "RMSE": 0.2794490045472224,
+      "MAE": 0.2354669888255612,
+      "R2": 0.27808400662721644,
+      "Interpretability": 0.12600000000000003,
+      "EaseOfUse": 0.08100000000000002
+    },
+    "promethee_q_critic": {
+      "net": {
+        "Bagging": 0.16575000000000004,
+        "Boosting": -0.021000000000000005,
+        "Stacking": -0.14475000000000005
+      },
+      "ranking": [
+        "Bagging",
+        "Boosting",
+        "Stacking"
+      ],
+      "q": {
+        "RMSE": 281.01062730321627,
+        "MAE": 93.175308117508,
+        "R2": 0.15762173698226195,
+        "Interpretability": 0.0,
+        "EaseOfUse": 0.0
+      }
+    },
+    "ranking_ahp": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "ranking_anp_supermatrix": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "ranking_critic": [
+      "Bagging",
+      "Boosting",
+      "Stacking"
+    ],
+    "ranking_ahp_noq": [
+      "Boosting",
+      "Bagging",
+      "Stacking"
+    ],
+    "kendall_critic_vs_ahp": 1.0,
+    "kendall_anp_vs_ahp": 1.0,
+    "significance": {
+      "friedman": {
+        "chi2": 4.866666666666674,
+        "p": 0.08774386502429399
+      },
+      "wilcoxon_pairwise": {
+        "Boosting vs Bagging": {
+          "p": 0.11417667381465435
+        },
+        "Boosting vs Stacking": {
+          "p": 0.4898460879921913
+        }
+      }
+    },
+    "sa": {
+      "baseline_MAR_p0": 4929.529377755512,
+      "SA": {
+        "Bagging": 0.5402560379402077,
+        "Boosting": 0.5512133397293525,
+        "Stacking": 0.5459765946548181
+      },
+      "glass_delta": {
+        "Bagging": 10.36069824850602,
+        "Boosting": 10.57083064774393,
+        "Stacking": 10.470403569263771
+      }
+    }
+  }
+}

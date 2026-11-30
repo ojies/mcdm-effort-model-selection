@@ -1,0 +1,3 @@
+results/cv_folds_parts/
+__pycache__/
+*.pyc
